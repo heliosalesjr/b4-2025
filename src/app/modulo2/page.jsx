@@ -12,8 +12,8 @@ export default function Modulo3() {
       <ProgressBar />
       <main >
       <Hero
-        title="O Módulo 3"
-        subtitle="Como planejar aulas e orientar os estudantes a realizar os projetos em sala de aula"
+        title="O Módulo 4"
+        subtitle="Avaliação dos Resultados e Culminância do Projeto"
         />
         
       <Modulo3ContentSection />

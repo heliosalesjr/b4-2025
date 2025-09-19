@@ -15,7 +15,7 @@ export default function Navbar() {
   const navLinks = [
     { name: "Módulo 3", href: "/" },
     
-    { name: "Monitoramento", href: "/monitoramento" },
+    { name: "Onde Estamos?", href: "/ondeestamos" },
     { name: "Métodos Avaliativos", href: "/metodosavaliativos" },
     { name: "Avaliação", href: "/avaliacao" },
     { name: "Encerramento", href: "/encerramento" },

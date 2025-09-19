@@ -37,7 +37,7 @@ export default function Modulo3ContentSection() {
                 
                 <div className="flex justify-center mt-8">
                   <Button asChild>
-                    <Link href="/monitoramento">Próxima Página: Monitoramento</Link>
+                    <Link href="/ondeestamos">Próxima Página: Onde Estamos?</Link>
                   </Button>
                 </div>
             

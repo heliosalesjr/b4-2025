@@ -13,7 +13,7 @@ export default function Home() {
       <main >
       <Hero
         title="CURSO DE FORMAÇÃO"
-        subtitle="Módulo 3 - Como planejar aulas e orientar os estudantes a realizar os projetos em sala de aula"
+        subtitle="Módulo 4 -  Avaliação dos Resultados e Culminância do Projeto"
         />
         
       <Modulo3ContentSection />

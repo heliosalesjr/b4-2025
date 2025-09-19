@@ -9,17 +9,17 @@ const objetivos = [
   {
     icon: <GiTeacher size={32} className="text-blue-600" />,
     
-    description: 'É comum que professores se dediquem bastante ao planejamento e à execução de projetos, mas ainda assim tenham dúvidas se os estudantes realmente aprenderam o que era esperado. '
+    description: 'Mais do que uma “entrega final”, a culminância é uma chance de reconhecer o que foi construído juntos, de dar visibilidade ao trabalho feito e de fechar o ciclo com clareza e sentido.'
   },
   {
     icon: <GiToolbox size={32} className="text-red-500" />,
     
-    description: 'Esse tipo de situação aponta para a importância do monitoramento e da avaliação como ferramentas que apoiam a tomada de decisão pedagógica. '
+    description: 'Por fim, vamos retomar os registros, como o Diário de Bordo e o Padlet, e ver como eles ajudam a acompanhar o desenvolvimento dos estudantes, e da prática docente também.'
   },
   {
     icon: <GiTrophyCup size={32} className="text-green-500" />,
     
-    description: 'Esse módulo parte dessa pergunta e mostra como usar o monitoramento e a avaliação para acompanhar melhor o percurso dos estudantes.'
+    description: 'A proposta aqui é justamente isso: olhar para trás entendendo o que foi feito; e olhar pra frente já pensando no que pode continuar a partir disso.'
   },
   
 ]
@@ -51,13 +51,13 @@ const Modulo3Objetivos = () => {
       <div className="flex items-center justify-center gap-3 mb-8">
         <div className="w-1 h-12 bg-gradient-to-b from-blue-500 to-green-500 rounded-full"></div>
         <h2 className="text-4xl font-bold text-center text-slate-700">
-          Objetivos do Módulo 3
+          Objetivos do Módulo 4
         </h2>
         
         <div className="w-1 h-12 bg-gradient-to-b from-green-500 to-slate-500 rounded-full"></div>
         
       </div>
-      <p className='text-center text-lg my-4'>Você já terminou um projeto e percebeu que os alunos se envolveram, mas não aprenderam o que você esperava? </p>
+      <p className='text-center text-lg my-4'>Bons estudos, e seguimos juntos.</p>
       <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3">
         {objetivos.map((obj, index) => (
           <div

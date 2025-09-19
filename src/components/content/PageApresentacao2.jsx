@@ -53,20 +53,18 @@ const PageApresentacao2 = () => {
           </div>
 
           <p className="text-slate-700 text-lg leading-relaxed">
-            Compreender o conceito e a importância do monitoramento pedagógico na Aprendizagem Baseada em Projetos.
+            Entender o papel da avaliação na ABP;
           </p>
           <p className="text-slate-700 text-lg leading-relaxed">
-            Identificar e aplicar diferentes métodos e tipos de avaliação (diagnóstica, formativa e somativa) no contexto da educação financeira.
+            Planejar estratégias de autoavaliação e avaliação entre pares;
           </p>
           <p className="text-slate-700 text-lg leading-relaxed">
-            Utilizar registros e ferramentas digitais, como o Padlet, para um monitoramento e avaliação eficazes dos projetos.
+            Organizar a culminância do projeto com base nas aprendizagens desenvolvidas;
           </p>
           <p className="text-slate-700 text-lg leading-relaxed">
-            Elaborar e aplicar rubricas de avaliação para promover clareza e autonomia no processo avaliativo.
+            Usar registros como apoio à avaliação e à devolutiva final.
           </p>
-          <p className="text-slate-700 text-lg leading-relaxed">
-            Reconhecer o erro como uma oportunidade de aprendizagem e utilizá-lo para aprimorar o processo avaliativo.
-          </p>
+          
         </div>
       </div>
     </div>

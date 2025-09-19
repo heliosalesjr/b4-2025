@@ -33,25 +33,32 @@ const PageApresentacao1 = () => {
           <div className="flex items-center gap-3">
             <div className="w-1 h-12 bg-gradient-to-b from-slate-500 to-blue-500 rounded-full"></div>
             <h2 className="text-4xl font-bold bg-gradient-to-r from-blue-700 to-green-700 bg-clip-text text-transparent">
-              Apresentação do Curso
+              Apresentação do Módulo 4
             </h2>
           </div>
           
           <p className="text-slate-700 text-lg leading-relaxed">
-            Nos Módulos 1 e 2 desta trilha formativa, mergulhamos na essência do programa "Aprendendo a Lidar com Dinheiro" da BEĨ Educação, compreendendo sua metodologia baseada em Projetos e as ferramentas essenciais para o planejamento de aulas, como o PPDA/PDA, SMART e 5W2H. Agora, no Módulo 3, daremos um passo fundamental: como garantir que todo esse planejamento e esforço se traduzam em aprendizagem efetiva para nossos estudantes?
+            Sejam bem-vindos e bem-vindas ao Módulo 4 da nossa formação.
+
+          </p>
+
+          <p className="text-slate-700 text-lg leading-relaxed">
+            Chegamos à etapa final do percurso neste ano, e talvez esse seja um bom momento para refletirmos com mais calma sobre tudo que foi feito até aqui: os caminhos percorridos, os ajustes no meio do caminho e, claro, as descobertas feitas com os estudantes.
 
           </p>
           
           <p className="text-slate-700 text-lg leading-relaxed">
-            Desenvolvido pela equipe pedagógica da{' '}
-            <span className="font-semibold ">BEĨ Educação</span>, em parceria com a 
-            equipe de tecnologia da{' '}
-            <span className="font-semibold">SEDUC</span>, o curso é oferecido no 
-            formato <span className="font-semibold text-slate-800">autoinstrucional</span> — ou seja, 
-            sem a presença de tutores para interação ou esclarecimento de dúvidas dos participantes.
+            Neste último módulo, conversaremos sobre como avaliar os resultados dos projetos. Mas não no sentido de dar nota ou encerrar um ciclo com apenas um número. A ideia aqui é outra: pensar em formas de organizar o que foi aprendido, de valorizar os avanços, mesmo os pequenos, e de escutar como os próprios estudantes enxergam o que viveram. Por isso, vamos apresentar aqui algumas propostas de autoavaliação e avaliação entre pares, que ajudam a ampliar o olhar sobre o processo e a criar espaços de conversa e escuta.
+
           </p>
           
+          <p className="text-slate-700 text-lg leading-relaxed">
+            Também falaremos sobre culminância, que é aquele momento em que tudo se junta: as ideias, as produções, as experiências e as aprendizagens. 
+
+          </p>
+
           
+
         </div>
         
         {/* Imagem - 1/3 da largura */}

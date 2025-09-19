@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import FadeInWhenVisible from "./FadeInWhenVisible"
 
-import MetAvaIntro from './content/MetAvaIntro'
+import MetAvaIntro from './content/OndeEstamosIntro'
 import MetAvErro from './content/MetAvErro'
 import MetAvaTipos from './content/MetAvaTipos'
 import MetAvaAt from './content/MetAvaAt'
