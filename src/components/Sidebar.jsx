@@ -13,8 +13,8 @@ const navigation = {
       
     ]
   },
-  'Monitoramento': {
-    path: '/monitoramento',
+  'Onde Estamos?': {
+    path: '/ondeestamos',
     components: [
       { id: 'o-que-e', title: 'O que é?' },
       { id: 'aspectos', title: 'Aspectos principais' },
@@ -34,8 +34,8 @@ const navigation = {
        
     ]
   },
-  'Avaliação': {
-    path: '/avaliacao',
+  'Culminância': {
+    path: '/culminancia',
     components: [
       { id: 'avaliacao-intro', title: 'Introdução' },
       { id: 'avaliacao-rubrica', title: 'Rubricas' },
@@ -43,6 +43,14 @@ const navigation = {
       
       
 
+    ]
+  },
+
+  'Registros': {
+    path: '/registros',
+    components: [
+      { id: 'encerramento-intro', title: 'Encerrando o Módulo 3' },
+      { id: 'encerramento-quiz', title: 'Teste seus conhecimentos!' },
     ]
   },
   
