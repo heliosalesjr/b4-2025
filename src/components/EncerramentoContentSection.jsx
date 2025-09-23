@@ -9,18 +9,10 @@ export default function EncerramentoContentSection() {
       <section id="content" className="w-full">
         <div className="container mx-auto px-4 md:px-6">
           <div className="mx-auto max-w-5xl space-y-8 mb-16">
-
-            
-             
-            
-            <FadeInWhenVisible>
-                <EncerramentoIntro />
-            </FadeInWhenVisible>
-          
      
-            <FadeInWhenVisible>
+            
               <EncerramentoQuiz />
-            </FadeInWhenVisible>
+           
             
           </div>
         </div>

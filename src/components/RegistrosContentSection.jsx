@@ -2,6 +2,8 @@
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import FadeInWhenVisible from "./FadeInWhenVisible"
+import RegistroAvaliacao from "./content/RegistroAvaliacao"
+import RegistroCulm from "./content/RegistroCulm"
 
 
 
@@ -13,9 +15,11 @@ export default function RegistrosContentSection() {
           
             
             <FadeInWhenVisible>
-             
+                <RegistroAvaliacao />
             </FadeInWhenVisible>
-            
+            <FadeInWhenVisible>
+                <RegistroCulm />
+            </FadeInWhenVisible>
 
           <div className="flex justify-center mt-8">
             <Button asChild>

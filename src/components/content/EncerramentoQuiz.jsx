@@ -14,175 +14,108 @@ import { useSidebar } from "@/contexts/SidebarContext";
 const perguntas = [
   {
     id: 1,
-    enunciado: "O que é monitoramento pedagógico na ABP?",
+    enunciado: "Qual das opções abaixo descreve melhor o conceito de culminância em um projeto pedagógico?",
     opcoes: [
-      "A) Acompanhamento contínuo das etapas do projeto, com registros e devolutivas ao longo do processo.",
-      "B) Observação apenas no momento das apresentações finais.",
-      "C) Uso de instrumentos avaliativos em momentos específicos para verificar avanços.",
-      "D) Reuniões periódicas para discutir ajustes nas atividades planejadas.",
+      "A) Um evento final com apresentações dos alunos para a comunidade",
+      "B) Um momento isolado para encerrar o projeto com festa",
+      "C) Uma etapa que integra apresentação, sistematização e reflexão sobre a experiência vivida",
+      "D) Um produto final obrigatório para avaliação do desempenho",
     ],
-    correta: 0,
+    correta: 2,
     feedbacks: [
-      "Perfeito! O monitoramento pedagógico na ABP é exatamente isso: um acompanhamento contínuo que permite ajustes e melhorias durante todo o processo.",
-      "Incorreto. O monitoramento não se limita apenas às apresentações finais, mas acompanha todo o processo de desenvolvimento do projeto.",
-      "Não está completo. O monitoramento vai além de momentos específicos, sendo um processo contínuo de acompanhamento.",
-      "Embora as reuniões sejam importantes, o monitoramento pedagógico é mais amplo, incluindo registros e devolutivas constantes.",
+      "Incorreto. Embora possa envolver apresentações para a comunidade, a culminância é mais ampla que apenas um evento final.",
+      "Incorreto. A culminância não é um momento isolado ou meramente festivo, mas sim um processo integrado.",
+      "Exato! A culminância é uma etapa que integra apresentação, sistematização e reflexão sobre toda a experiência vivida no projeto.",
+      "Incorreto. A culminância vai além de um produto final para avaliação, envolvendo reflexão e sistematização da experiência.",
     ],
   },
   {
     id: 2,
-    enunciado: "Qual é uma das áreas do monitoramento do PPDA?",
+    enunciado: "O que caracteriza uma culminância significativa?",
     opcoes: [
-      "A) Registro de presença e participação nas atividades.",
-      "B) Objetivos conceituais, procedimentais e atitudinais.",
-      "C) Observação de mudanças no interesse dos alunos durante o projeto.",
-      "D) Avaliação da aplicação prática do conteúdo.",
+      "A) Ter pais e gestores presentes no dia da apresentação",
+      "B) Proporcionar que os estudantes reflitam sobre o que aprenderam e como aprenderam",
+      "C) Usar materiais caros e apresentações elaboradas",
+      "D) Avaliar o desempenho por meio de provas objetivas",
     ],
     correta: 1,
     feedbacks: [
-      "Não é a resposta correta. Embora o registro de presença seja importante, não é uma área específica do monitoramento do PPDA.",
-      "Excelente! Os objetivos conceituais, procedimentais e atitudinais são áreas fundamentais do monitoramento no PPDA.",
-      "Essa observação é relevante, mas não constitui uma área específica do monitoramento do PPDA.",
-      "A avaliação prática é importante, mas não é a área específica mencionada no contexto do PPDA.",
+      "Embora a presença de familiares seja importante, não é isso que caracteriza uma culminância significativa.",
+      "Perfeito! Uma culminância significativa proporciona reflexão metacognitiva sobre o processo de aprendizagem.",
+      "Incorreto. O valor da culminância não está nos recursos materiais, mas no processo de reflexão.",
+      "Incorreto. Provas objetivas não caracterizam uma culminância significativa, que prioriza a reflexão sobre o processo.",
     ],
   },
   {
     id: 3,
-    enunciado: "Complete a frase: O Plano de Ação Coletivo é um documento que serve principalmente para __________.",
+    enunciado: "Durante a culminância, por que é importante envolver os próprios alunos nos registros do processo?",
     opcoes: [
-      "A) Guardar ideias para projetos futuros.",
-      "B) Estabelecer tarefas, prazos e responsáveis pela execução.",
-      "C) Definir exclusivamente as notas finais.",
-      "D) Apresentar os resultados finais para a comunidade escolar.",
+      "A) Para garantir evidências visuais para a coordenação pedagógica",
+      "B) Para substituir a avaliação escrita ao final do projeto",
+      "C) Para fortalecer o protagonismo e incentivar a autorreflexão sobre a aprendizagem",
+      "D) Para cumprir exigências burocráticas da escola",
     ],
-    correta: 1,
+    correta: 2,
     feedbacks: [
-      "Não é o objetivo principal. O Plano de Ação Coletivo tem função organizacional imediata, não de arquivamento.",
-      "Correto! O Plano de Ação Coletivo organiza as tarefas, define prazos e estabelece responsabilidades para a execução do projeto.",
-      "Incorreto. O plano não se destina à definição de notas, mas à organização das ações do projeto.",
-      "Essa não é a função principal. O plano organiza a execução, não a apresentação final.",
+      "Embora possa gerar evidências, não é esse o objetivo principal do envolvimento dos alunos nos registros.",
+      "Incorreto. O registro dos alunos não substitui outras formas de avaliação, mas as complementa.",
+      "Correto! Envolver os alunos nos registros fortalece seu protagonismo e desenvolve a capacidade de autorreflexão.",
+      "Incorreto. O objetivo não é burocrático, mas pedagógico, visando o desenvolvimento da autonomia dos estudantes.",
     ],
   },
   {
     id: 4,
-    enunciado: "Um grupo de alunos está usando o Diário de Bordo para registrar o que foi feito em cada etapa, dificuldades encontradas e soluções criadas. Qual é o principal benefício desse uso?",
+    enunciado: "Entre os exemplos práticos a seguir, qual representa uma culminância que favorece reflexão e vínculo com a comunidade?",
     opcoes: [
-      "A) Facilita a organização e permite acompanhar a evolução do projeto.",
-      "B) Funciona como registro pessoal de experiências do professor.",
-      "C) Guarda apenas dados numéricos de desempenho.",
-      "D) Serve para substituir relatórios de avaliação.",
+      "A) Roda de conversa com especialistas da área",
+      "B) Feira com jogos e comidas típicas",
+      "C) Roda de conversa com familiares, em que os alunos compartilham o que aprenderam e como isso impactou suas vidas",
+      "D) Entrega de certificados de participação",
     ],
-    correta: 0,
+    correta: 2,
     feedbacks: [
-      "Perfeito! O Diário de Bordo é uma ferramenta de organização que permite documentar e acompanhar todo o desenvolvimento do projeto.",
-      "Incorreto. O Diário de Bordo é uma ferramenta dos alunos, não do professor.",
-      "Não é correto. O Diário de Bordo registra informações qualitativas, não apenas dados numéricos.",
-      "Não substitui relatórios, mas complementa o processo de avaliação e monitoramento.",
+      "Embora seja enriquecedor, uma roda com especialistas não necessariamente favorece o vínculo com a comunidade familiar.",
+      "Uma feira pode ser interessante, mas não necessariamente promove reflexão sobre a aprendizagem.",
+      "Excelente! Esta modalidade combina reflexão sobre a aprendizagem com fortalecimento dos vínculos familiares e comunitários.",
+      "A entrega de certificados é formal, mas não promove reflexão nem fortalece vínculos significativos.",
     ],
   },
   {
     id: 5,
-    enunciado: "Entre as ferramentas digitais abaixo, qual é a mais indicada para reunir ideias e registros de forma colaborativa e visual?",
+    enunciado: "Qual recurso digital é geralmente sugerido para registros colaborativos ao longo do projeto?",
     opcoes: [
-      "A) Google Docs.",
-      "B) Padlet.",
-      "C) Excel.",
-      "D) Trello.",
+      "A) Canva",
+      "B) Google Forms",
+      "C) Padlet",
+      "D) Scrumblr",
     ],
-    correta: 1,
+    correta: 2,
     feedbacks: [
-      "Embora o Google Docs seja colaborativo, não é a melhor opção para organização visual de ideias e registros.",
-      "Correto! O Padlet é ideal para reunir ideias e registros de forma colaborativa e visual, como um mural digital.",
-      "O Excel é mais adequado para dados numéricos e tabelas, não para colaboração visual de ideias.",
-      "O Trello é bom para gerenciamento de tarefas, mas o Padlet é mais adequado para reunir ideias de forma visual.",
+      "O Canva é excelente para design gráfico, mas não é a ferramenta mais indicada para registros colaborativos.",
+      "O Google Forms é útil para questionários, mas não é ideal para registros colaborativos ao longo do projeto.",
+      "Correto! O Padlet é uma ferramenta ideal para registros colaborativos, funcionando como um mural digital interativo.",
+      "Embora o Scrumblr seja colaborativo, o Padlet é mais amplamente sugerido para registros de projetos educacionais.",
     ],
   },
   {
     id: 6,
-    enunciado: "A avaliação que ocorre durante o processo, com o objetivo de identificar avanços e ajustar estratégias, recebe o nome de:",
+    enunciado: "A culminância precisa ser um evento formal e complexo?",
     opcoes: [
-      "A) Diagnóstica.",
-      "B) Somativa.",
-      "C) Formativa.",
-      "D) Analítica.",
-    ],
-    correta: 2,
-    feedbacks: [
-      "A avaliação diagnóstica acontece antes do processo, para conhecer o estado inicial dos alunos.",
-      "A avaliação somativa ocorre ao final do processo, para verificar os resultados alcançados.",
-      "Exato! A avaliação formativa acontece durante o processo e tem como objetivo melhorar e ajustar as estratégias de ensino.",
-      "Não existe um tipo de avaliação chamado 'analítica' na classificação pedagógica tradicional.",
-    ],
-  },
-  {
-    id: 7,
-    enunciado: "Se o objetivo é conhecer o que os alunos já sabem e quais são seus interesses antes de iniciar o projeto, deve-se aplicar:",
-    opcoes: [
-      "A) Avaliação somativa.",
-      "B) Avaliação diagnóstica.",
-      "C) Autoavaliação.",
-      "D) Avaliação formativa.",
+      "A) Sim, pois deve envolver toda a escola e comunidade externa",
+      "B) Não, pode ser simples, desde que envolva sentido para os alunos e reflexão sobre o processo vivido",
+      "C) Sim, para garantir que todos os estudantes sejam avaliados igualmente",
+      "D) Não, mas deve ter caráter avaliativo exclusivamente somativo",
     ],
     correta: 1,
     feedbacks: [
-      "A avaliação somativa é aplicada ao final do processo para verificar os resultados obtidos.",
-      "Correto! A avaliação diagnóstica é feita no início para conhecer os conhecimentos prévios e interesses dos alunos.",
-      "A autoavaliação é quando os próprios alunos avaliam seu desempenho, não é específica para o início do projeto.",
-      "A avaliação formativa ocorre durante o processo, não antes dele começar.",
-    ],
-  },
-  {
-    id: 8,
-    enunciado: "Leia a seguinte situação: No encerramento do projeto, a equipe decide aplicar uma avaliação para verificar se os objetivos propostos foram atingidos e registrar os resultados obtidos. Essa avaliação é:",
-    opcoes: [
-      "A) Diagnóstica.",
-      "B) Formativa.",
-      "C) Somativa.",
-      "D) Processual.",
-    ],
-    correta: 2,
-    feedbacks: [
-      "A avaliação diagnóstica acontece no início, não no encerramento do projeto.",
-      "A avaliação formativa ocorre durante o processo, não no final.",
-      "Perfeito! A avaliação somativa é aplicada ao final do processo para verificar se os objetivos foram alcançados.",
-      "Avaliação processual é outro nome para avaliação formativa, que acontece durante o processo.",
-    ],
-  },
-  {
-    id: 9,
-    enunciado: "Marque a alternativa que melhor justifica a importância de analisar erros durante o processo de aprendizagem:",
-    opcoes: [
-      "A) Permite compreender como o estudante conecta novos conhecimentos aos já existentes.",
-      "B) Serve para descontar pontos de forma justa.",
-      "C) Prova que o aluno não estudou o suficiente.",
-      "D) Garante a padronização das notas.",
-    ],
-    correta: 0,
-    feedbacks: [
-      "Excelente! Analisar erros ajuda a compreender o processo de aprendizagem e como os alunos constroem conhecimento.",
-      "Incorreto. Analisar erros não tem como objetivo punir, mas compreender e melhorar a aprendizagem.",
-      "Essa é uma visão equivocada. Os erros fazem parte natural do processo de aprendizagem.",
-      "A análise de erros não visa padronização, mas compreensão individual do processo de aprendizagem.",
-    ],
-  },
-  {
-    id: 10,
-    enunciado: "Quais são os três elementos básicos de uma rubrica eficaz?",
-    opcoes: [
-      "A) Parâmetros de avaliação, pontuação e justificativa.",
-      "B) Critérios objetivos, indicadores de qualidade e exemplos práticos.",
-      "C) Tarefa bem descrita, critérios claros e níveis de desempenho definidos.",
-      "D) Descrição da atividade, indicadores e escala de pontuação.",
-    ],
-    correta: 2,
-    feedbacks: [
-      "Não está completo. Faltam elementos fundamentais como a descrição da tarefa e níveis de desempenho.",
-      "Esses elementos são importantes, mas não constituem os três elementos básicos fundamentais de uma rubrica.",
-      "Perfeito! Uma rubrica eficaz deve ter: tarefa bem descrita, critérios claros e níveis de desempenho bem definidos.",
-      "Embora sejam elementos relevantes, não representam os três elementos básicos essenciais de uma rubrica.",
+      "Incorreto. A culminância não precisa ser formal ou envolver necessariamente toda a escola e comunidade externa.",
+      "Perfeito! A culminância pode ser simples, o importante é que tenha significado para os alunos e promova reflexão.",
+      "Incorreto. A formalidade e complexidade não garantem avaliação mais adequada ou igualitária.",
+      "Incorreto. A culminância não deve ter caráter exclusivamente somativo, mas sim reflexivo sobre todo o processo.",
     ],
   },
 ];
+
 
 export default function EncerramentoQuiz() {
   const ref = useRef(null);
@@ -253,12 +186,20 @@ export default function EncerramentoQuiz() {
       className=" rounded-xl bg-gradient-to-br from-white to-slate-50 p-8 shadow-2xl border border-slate-100"
     >
       <div ref={ref}
-            id="encerramento-quiz" className="scroll-mt-20 flex items-center justify-center gap-3 mb-8">
-        <div className="w-1 h-12 bg-gradient-to-b from-blue-500 to-green-500 rounded-full" />
-        <h2 className="text-3xl font-bold text-center text-slate-700">
-          Quiz: Monitoramento Pedagógico na ABP
-        </h2>
-        <div className="w-1 h-12 bg-gradient-to-b from-green-500 to-slate-500 rounded-full" />
+            id="encerramento-quiz" className="flex items-center justify-center gap-3 mb-8">
+        <div className="scroll-mt-20 mt-8 bg-white py-4 text-center">
+          <h2 className="text-2xl md:text-4xl font-bold text-slate-700 py-4">
+            Encerrando o Módulo 4
+          </h2>
+
+          {/* Subtítulo */}
+          <p className="text-slate-700 text-base md:text-lg max-w-3xl mx-auto">
+            Para encerrar este módulo, que tal verificar o quanto absorveu do conteúdo? Responda ao quiz para consolidar sua aprendizagem e refletir sobre os principais pontos do módulo.
+
+          </p>
+        </div>
+        
+        
       </div>
 
       {Object.keys(respostas).length > 0 && (
