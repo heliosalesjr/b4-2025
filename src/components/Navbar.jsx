@@ -18,6 +18,7 @@ export default function Navbar() {
     { name: "Onde Estamos?", href: "/ondeestamos" },
     { name: "Métodos Avaliativos", href: "/metodosavaliativos" },
     { name: "Culminância", href: "/culminancia" },
+    { name: "Registros", href: "/registros" },
     { name: "Encerramento", href: "/encerramento" },
   ]
 

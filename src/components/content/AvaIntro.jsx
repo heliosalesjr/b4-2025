@@ -38,7 +38,11 @@ const AvaIntro = () => {
           <div className="w-1 h-12 bg-gradient-to-b from-green-500 to-slate-500 rounded-full"></div>
         </div>
         <p className="text-slate-600 text-lg max-w-4xl mx-auto leading-relaxed">
-          A eficácia da avaliação, especialmente a formativa, depende diretamente da qualidade dos registros e do monitoramento contínuo. Os registros não são apenas burocracia; são a memória do processo de aprendizagem, fornecendo evidências concretas para a avaliação.
+         Quando chegamos ao fim de um projeto, não se trata apenas de “terminar o conteúdo”. A culminância é o momento em que paramos para olhar para trás e pensar: o que fizemos juntos? O que aprendemos? O que queremos mostrar para os outros? Ela funciona como uma síntese, um encerramento com sentido, e ajuda os estudantes a enxergar o percurso que fizeram.
+        </p> 
+        <p className="text-slate-600 text-lg max-w-4xl mx-auto leading-relaxed">
+         Mais do que apresentar um produto pronto, a culminância é uma oportunidade de compartilhar o processo vivido. Isso inclui as descobertas, os desafios, os aprendizados e até o que não deu certo, porque tudo isso faz parte de aprender.
+
         </p>
       </div>
 
@@ -48,20 +52,18 @@ const AvaIntro = () => {
           <div className="flex items-center gap-3">
             <div className="w-1 h-8 bg-gradient-to-b from-green-500 to-blue-500 rounded-full"></div>
             <h2 className="text-2xl font-bold text-slate-800">
-              O Diário de Bordo como ferramenta central
+              Ela serve para:
             </h2>
           </div>
           
-          <p className="text-slate-700 text-base leading-relaxed">
-            O Diário de Bordo, já mencionado como crucial para o monitoramento, é igualmente vital para a avaliação. Ele permite ao professor:
-          </p>
+         
           
           <div className="space-y-4">
             <div className="flex gap-3">
               <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
               <div>
                 <p className="text-slate-700 text-base leading-relaxed">
-                  <span className="font-semibold text-slate-800">Acompanhar o progresso individual e coletivo:</span> Registros regulares sobre a participação dos alunos, suas contribuições, dificuldades e superações oferecem um panorama detalhado do desenvolvimento de cada um.
+                  <span className="font-semibold text-slate-800">Valorizar a autoria dos estudantes</span>, permitindo que eles mostrem, com suas próprias palavras e produções, o que construíram ao longo do tempo;
                 </p>
               </div>
             </div>
@@ -70,7 +72,7 @@ const AvaIntro = () => {
               <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
               <div>
                 <p className="text-slate-700 text-base leading-relaxed">
-                  <span className="font-semibold text-slate-800">Identificar padrões:</span> Ao longo do tempo, o Diário de Bordo pode revelar padrões de aprendizagem, como conceitos que geram mais dúvidas ou habilidades que precisam ser mais desenvolvidas.
+                  <span className="font-semibold text-slate-800">Ajudar o grupo a perceber os aprendizados mais amplos do projeto</span>, inclusive aqueles que não cabem num formulário ou prova;
                 </p>
               </div>
             </div>
@@ -79,7 +81,7 @@ const AvaIntro = () => {
               <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
               <div>
                 <p className="text-slate-700 text-base leading-relaxed">
-                  <span className="font-semibold text-slate-800">Fundamentar o feedback:</span> Com base nos registros, o feedback ao estudante se torna mais específico, justo e eficaz, pois se apoia em observações concretas e não apenas em impressões.
+                  <span className="font-semibold text-slate-800">Registrar o processo vivido</span>, por meio de fotos, vídeos, falas, desenhos, relatos ou outras formas que façam sentido;
                 </p>
               </div>
             </div>
@@ -88,7 +90,7 @@ const AvaIntro = () => {
               <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
               <div>
                 <p className="text-slate-700 text-base leading-relaxed">
-                  <span className="font-semibold text-slate-800">Documentar o processo:</span> Em projetos de longa duração, o Diário de Bordo serve como um histórico que pode ser consultado para entender o percurso, as decisões tomadas e os resultados alcançados.
+                  <span className="font-semibold text-slate-800">Encerrar o projeto de modo significativo</span>, criando uma sensação de fechamento que conecta todas as etapas anteriores.
                 </p>
               </div>
             </div>
@@ -98,7 +100,7 @@ const AvaIntro = () => {
         <div className="flex items-center justify-center h-full order-2">
           <div className="relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 w-full h-full min-h-64">
             <Image
-              src="/db.jpg"
+              src="/culminancia.jpg"
               alt="Diário de Bordo como ferramenta central"
               fill
               className="rounded-xl object-cover hover:scale-105 transition-transform duration-300"
@@ -112,7 +114,7 @@ const AvaIntro = () => {
         <div className="flex items-center justify-center h-full order-2 md:order-1">
           <div className="relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 w-full h-full min-h-64">
             <Image
-              src="/donedone.jpg"
+              src="/checky.jpg"
               alt="Rubricas de Avaliação"
               fill
               className="rounded-xl object-cover hover:scale-105 transition-transform duration-300"
@@ -123,17 +125,16 @@ const AvaIntro = () => {
         <div className="md:col-span-2 space-y-6 flex flex-col justify-center order-1 md:order-2">
           <div className="flex items-center gap-3">
             <div className="w-1 h-8 bg-gradient-to-b from-blue-500 to-green-500 rounded-full"></div>
-            <h2 className="text-2xl font-bold text-slate-800">
-              Rubricas de Avaliação: transparência e participação no processo avaliativo
-            </h2>
+            <h2 className="text-2xl font-bold text-slate-800">Resumindo:</h2>
           </div>
           
           <p className="text-slate-700 text-base leading-relaxed">
-            As rubricas de avaliação são ferramentas poderosas que trazem clareza, objetividade e transparência ao processo avaliativo, tanto para o professor quanto para o estudante. Elas são especialmente úteis na Aprendizagem Baseada em Projetos, onde a avaliação de produtos complexos e habilidades diversas pode ser subjetiva sem critérios bem definidos.
+            A culminância não precisa ser um grande evento ou envolver toda a escola. Em muitos casos, uma roda de conversa bem conduzida, um mural com reflexões ou uma apresentação simples feita entre as turmas já cumprem bem esse papel.
+
           </p>
           
           <p className="text-slate-700 text-base leading-relaxed">
-            As rubricas de avaliação, ou rubricas avaliativas, são comumente definidas como o desenvolvimento de critérios ou atributos da tarefa a ser realizada pelo estudante.
+            Com isso, cada escola pode encontrar sua forma de organizar esse momento. O importante é que ele seja viável e tenha relação com o que foi construído com a turma.
           </p>
         </div>
       </div>

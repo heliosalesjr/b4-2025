@@ -5,6 +5,10 @@ import FadeInWhenVisible from "./FadeInWhenVisible"
 import AvaIntro from "./content/AvaIntro"
 import AvaRubrica from "./content/AvaRubrica"
 import AvaBeneficios from "./content/AvaBeneficios"
+import CulmComo from "./content/CulmComo"
+import CulmPossibilidades from "./content/CulmPossibilidades"
+import CulmAprofundando from "./content/CulmAprofundando"
+import CulmExemplos from "./content/CulmExemplos"
 
 
 
@@ -19,15 +23,17 @@ export default function CulminanciaContentSection() {
              <AvaIntro />
             </FadeInWhenVisible>
             <FadeInWhenVisible>
-              <AvaRubrica />
+              <CulmComo />
             </FadeInWhenVisible>
             <FadeInWhenVisible>
-              <AvaBeneficios />
+              <CulmPossibilidades />
             </FadeInWhenVisible>
+            <CulmAprofundando />
+            <CulmExemplos />
 
           <div className="flex justify-center mt-8">
             <Button asChild>
-              <Link href="/encerramento">Próxima Página: Encerramento</Link>
+              <Link href="/registros">Próxima Página: Registros</Link>
             </Button>
           </div>
         </div>
