@@ -6,7 +6,7 @@ import MoniPPDA from "./content/MoniPPDA"
 import MoniDef from "./content/MoniDef"
 
 import AvaIntro from "./content/AvaIntro"
-import OndeEstamosIntro from "./content/OndeEstamosIntro"
+import OndeEstamosIntro from "./content/MetAvaIntro"
 import OEppda68 from "./content/OEppda68"
 import OEPratica from "./content/OEPratica"
 

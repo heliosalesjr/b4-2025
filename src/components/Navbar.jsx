@@ -13,11 +13,11 @@ export default function Navbar() {
   const pathname = usePathname()
 
   const navLinks = [
-    { name: "Módulo 3", href: "/" },
+    { name: "Módulo 4", href: "/" },
     
     { name: "Onde Estamos?", href: "/ondeestamos" },
     { name: "Métodos Avaliativos", href: "/metodosavaliativos" },
-    { name: "Avaliação", href: "/avaliacao" },
+    { name: "Culminância", href: "/culminancia" },
     { name: "Encerramento", href: "/encerramento" },
   ]
 

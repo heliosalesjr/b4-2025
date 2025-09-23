@@ -3,10 +3,17 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import FadeInWhenVisible from "./FadeInWhenVisible"
 
-import MetAvaIntro from './content/OndeEstamosIntro'
+import MetAvaIntro from './content/MetAvaIntro'
 import MetAvErro from './content/MetAvErro'
 import MetAvaTipos from './content/MetAvaTipos'
 import MetAvaAt from './content/MetAvaAt'
+import MAReflex from './content/MAReflex'
+import MARubrica from './content/MARubrica'
+import MAPorQue from './content/MAPorQue'
+import MAApplicacao from './content/MAAplicacao'
+import MAAvPares from './content/MAAVPares'
+import MAHabilidades from './content/MAHabilidades'
+import MAPlanejamento from './content/MAPlanejamento'
 
 
 const MAContentSection = () => {
@@ -18,18 +25,20 @@ const MAContentSection = () => {
             <MetAvaIntro />
           </FadeInWhenVisible>
           <FadeInWhenVisible>
-            <MetAvErro />
+            <MAReflex />
           </FadeInWhenVisible>
-          <FadeInWhenVisible>
-            <MetAvaTipos />
-          </FadeInWhenVisible>
-          <FadeInWhenVisible>
-            <MetAvaAt />
-          </FadeInWhenVisible>
+
+            <MARubrica />
+            <MAPorQue />
+            <MAHabilidades />
+            <MAApplicacao />
+            <MAPlanejamento />
+            <MAAvPares />
+          
           {/* Next Page Button */}
           <div className="flex justify-center mt-8">
             <Button asChild>
-              <Link href="/avaliacao">Próxima Página: Avaliação</Link>
+              <Link href="/culminancia">Próxima Página: Culminância</Link>
             </Button>
           </div>
         </div>
