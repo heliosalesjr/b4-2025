@@ -1,4 +1,7 @@
 "use client";
+
+import { useEffect, useRef } from 'react';
+import { useSidebar } from '@/contexts/SidebarContext';
 import React, { useState } from 'react';
 import { FaChevronDown, FaChevronRight, FaLightbulb, FaUsers, FaComments, FaStar, FaRocket } from 'react-icons/fa';
 
@@ -50,8 +53,28 @@ const OEPratica = () => {
     }
   ];
 
+  const ref = useRef();
+      const { markAsViewed } = useSidebar();
+    
+      useEffect(() => {
+        const observer = new IntersectionObserver(
+          ([entry]) => {
+            if (entry.isIntersecting) {
+              markAsViewed('oepratica');
+            }
+          },
+          { threshold: 0.5 }
+        );
+    
+        if (ref.current) {
+          observer.observe(ref.current);
+        }
+    
+        return () => observer.disconnect();
+      }, [markAsViewed]);
+
   return (
-    <div className="bg-gradient-to-br from-white to-slate-50 rounded-xl p-8 shadow-2xl border border-slate-100 space-y-8">
+    <div ref={ref} id="oepratica" className="scroll-mt-20 bg-gradient-to-br from-white to-slate-50 rounded-xl p-8 shadow-2xl border border-slate-100 space-y-8">
       {/* Título Principal */}
       <div className="text-center space-y-6">
         <div className="flex items-center justify-center gap-3">

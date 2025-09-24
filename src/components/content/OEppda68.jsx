@@ -1,4 +1,6 @@
 "use client";
+import { useEffect, useRef } from 'react';
+import { useSidebar } from '@/contexts/SidebarContext';
 import React from 'react';
 import { FaSearch, FaBook, FaCogs, FaPlay, FaCheckCircle, FaTrophy } from 'react-icons/fa';
 import { FiArrowRight } from 'react-icons/fi';
@@ -56,8 +58,28 @@ const OEppda68 = () => {
     }
   ];
 
+  const ref = useRef();
+    const { markAsViewed } = useSidebar();
+  
+    useEffect(() => {
+      const observer = new IntersectionObserver(
+        ([entry]) => {
+          if (entry.isIntersecting) {
+            markAsViewed('oeppda68');
+          }
+        },
+        { threshold: 0.5 }
+      );
+  
+      if (ref.current) {
+        observer.observe(ref.current);
+      }
+  
+      return () => observer.disconnect();
+    }, [markAsViewed]);
+
   return (
-    <div className="bg-gradient-to-br from-white to-slate-50 rounded-xl p-8 shadow-2xl border border-slate-100 space-y-8">
+    <div ref={ref} id="oeppda68" className="scroll-mt-20 bg-gradient-to-br from-white to-slate-50 rounded-xl p-8 shadow-2xl border border-slate-100 space-y-8">
       {/* Título com ícone */}
       <div className="text-center space-y-4">
         <div className="flex items-center justify-center gap-3">

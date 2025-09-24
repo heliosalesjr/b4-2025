@@ -16,7 +16,7 @@ const MARubrica = () => {
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          markAsViewed('o-que-e');
+          markAsViewed('rubrica');
         }
       },
       { threshold: 0.5 }
@@ -34,7 +34,7 @@ const MARubrica = () => {
   return (
     <motion.div
       ref={ref} 
-      id="o-que-e"
+      id="rubrica"
       layout
       className="scroll-mt-20 relative w-full h-[70vh] rounded-2xl overflow-hidden shadow-2xl"
       transition={{ duration: 1.2 }}

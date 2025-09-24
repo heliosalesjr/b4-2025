@@ -3,8 +3,7 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import FadeInWhenVisible from "./FadeInWhenVisible"
 import AvaIntro from "./content/AvaIntro"
-import AvaRubrica from "./content/AvaRubrica"
-import AvaBeneficios from "./content/AvaBeneficios"
+
 import CulmComo from "./content/CulmComo"
 import CulmPossibilidades from "./content/CulmPossibilidades"
 import CulmAprofundando from "./content/CulmAprofundando"
@@ -19,17 +18,22 @@ export default function CulminanciaContentSection() {
         <div className="mx-auto max-w-5xl space-y-8">
           
             
-            <FadeInWhenVisible>
+            
              <AvaIntro />
-            </FadeInWhenVisible>
+            
             <FadeInWhenVisible>
               <CulmComo />
             </FadeInWhenVisible>
             <FadeInWhenVisible>
               <CulmPossibilidades />
             </FadeInWhenVisible>
-            <CulmAprofundando />
-            <CulmExemplos />
+            <FadeInWhenVisible>
+              <CulmAprofundando />
+            </FadeInWhenVisible>
+            <FadeInWhenVisible>
+              <CulmExemplos />
+            </FadeInWhenVisible>
+            
 
           <div className="flex justify-center mt-8">
             <Button asChild>

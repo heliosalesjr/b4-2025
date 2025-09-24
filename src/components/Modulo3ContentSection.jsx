@@ -17,9 +17,9 @@ export default function Modulo3ContentSection() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="mx-auto max-w-5xl space-y-8">
             
-                <FadeInWhenVisible>
+               
                   < PageApresentacao1/>
-                </FadeInWhenVisible>
+                
                  
                  
                 <FadeInWhenVisible>

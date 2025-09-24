@@ -16,9 +16,9 @@ const navigation = {
   'Onde Estamos?': {
     path: '/ondeestamos',
     components: [
-      { id: 'o-que-e', title: 'O que é?' },
-      { id: 'aspectos', title: 'Aspectos principais' },
-      { id: 'monitoramento-ppda', title: 'Monitoramento e o PPDA' },
+      { id: 'onde-estamos-projeto', title: 'Onde estamos no Projeto?' },
+      { id: 'oeppda68', title: 'Etapas de Desenvolvimento do Projeto' },
+      { id: 'oepratica', title: 'Na Prática' },
       
     ]
   },
@@ -26,10 +26,13 @@ const navigation = {
     path: '/metodosavaliativos',
     components: [
       { id: 'ma-intro', title: 'Métodos Avaliativos - Introdução' },
-      { id: 'importancia-erro', title: 'A importância do erro' },
-      { id: 'tipos-avaliacao', title: 'Tipos de avaliação' },
-      { id: 'atividade-pratica', title: 'Atividade prática' },
-      
+      { id: 'ma-reflex', title: 'Avaliar de Forma Reflexiva' },
+      { id: 'rubrica', title: 'Lembrando da Rubrica' },
+      { id: 'ma-porque', title: 'Autoavaliação' },
+      { id: 'habilidades-autoavaliacao', title: 'Habilidades Desenvolvidas na Autoavaliação' },
+      { id: 'ma-aplicacao', title: 'Como aplicar a Autoavaliação?' },
+      { id: 'planejamento-autoavaliacao', title: 'Planejando uma Autoavaliação Significativa' },
+      { id: 'ma-av-pares', title: 'Avaliação entre Pares' },
       
        
     ]
@@ -37,9 +40,11 @@ const navigation = {
   'Culminância': {
     path: '/culminancia',
     components: [
-      { id: 'avaliacao-intro', title: 'Introdução' },
-      { id: 'avaliacao-rubrica', title: 'Rubricas' },
-      { id: 'avaliacao-beneficios', title: 'Benefícios' },
+      { id: 'avaliacao-intro', title: 'A culminância do projeto' },
+      { id: 'culminancia-como', title: 'Como organizar?' },
+      { id: 'culminancia-exemplos', title: 'Possibilidades de culminância' },
+      { id: 'culminancia-aprofundando', title: 'Aprofundando' },
+      { id: 'exemplos-praticos', title: 'Exemplos práticos' },
       
       
 
@@ -49,16 +54,17 @@ const navigation = {
   'Registros': {
     path: '/registros',
     components: [
-      { id: 'encerramento-intro', title: 'Encerrando o Módulo 3' },
-      { id: 'encerramento-quiz', title: 'Teste seus conhecimentos!' },
+      { id: 'registros-avaliacao', title: 'Registros e avaliação do percurso' },
+      { id: 'depois-culminancia', title: 'E depois da culminância?' },
     ]
   },
   
   'Encerramento': {
     path: '/encerramento',
     components: [
-      { id: 'encerramento-intro', title: 'Encerrando o Módulo 3' },
-      { id: 'encerramento-quiz', title: 'Teste seus conhecimentos!' },
+      { id: 'encerramento-quiz', title: 'Encerrando o Módulo 4 - Quiz!' },
+      
+      
     ]
   },
 };

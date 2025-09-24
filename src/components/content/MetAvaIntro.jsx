@@ -11,7 +11,7 @@ const EvaluationTypes = () => {
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          markAsViewed('evaluation-types');
+          markAsViewed('ma-intro');
         }
       },
       { threshold: 0.5 }
@@ -25,7 +25,7 @@ const EvaluationTypes = () => {
   }, [markAsViewed]);
 
   return (
-    <div ref={ref} id="evaluation-types" className="scroll-mt-20 rounded-xl bg-gradient-to-br from-white to-slate-50 p-8 shadow-2xl border border-slate-100 space-y-12">
+    <div ref={ref} id="ma-intro" className="scroll-mt-20 rounded-xl bg-gradient-to-br from-white to-slate-50 p-8 shadow-2xl border border-slate-100 space-y-12">
       
       {/* Título Principal */}
       <div className="text-center space-y-6">

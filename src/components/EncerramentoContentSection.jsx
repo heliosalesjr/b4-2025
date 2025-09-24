@@ -1,7 +1,6 @@
 
 
-import FadeInWhenVisible from "./FadeInWhenVisible"
-import EncerramentoIntro from "./content/EncerramentoIntro"
+
 import EncerramentoQuiz from "./content/EncerramentoQuiz"
 
 export default function EncerramentoContentSection() {

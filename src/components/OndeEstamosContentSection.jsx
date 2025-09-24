@@ -1,12 +1,8 @@
 import { Button } from "@/components/ui/button"
 import FadeInWhenVisible from "./FadeInWhenVisible"
 import Link from "next/link"
-import MoniMoni from "./content/MoniMoni"
-import MoniPPDA from "./content/MoniPPDA"
-import MoniDef from "./content/MoniDef"
 
-import AvaIntro from "./content/AvaIntro"
-import OndeEstamosIntro from "./content/MetAvaIntro"
+import OndeEstamosIntro from "./content/OndeEstamosIntro"
 import OEppda68 from "./content/OEppda68"
 import OEPratica from "./content/OEPratica"
 
@@ -23,8 +19,10 @@ export default function OndeEstamos() {
               <FadeInWhenVisible>
                 <OEppda68 />
               </FadeInWhenVisible>
+              <FadeInWhenVisible>
+                <OEPratica />
+              </FadeInWhenVisible>
               
-              <OEPratica />
              
                   
      
